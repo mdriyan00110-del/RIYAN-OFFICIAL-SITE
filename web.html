@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>আমার ওয়েবসাইট</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 64px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: var(--primary-hover);
+    }
+
+    section {
+      padding: 48px 0;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    #formStatus {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .nav-links {
+        gap: 12px;
+      }
+      .nav-links a {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">আমার সাইট</a>
+      <ul class="nav-links">
+        <li><a href="#services">সেবাসমূহ</a></li>
+        <li><a href="#about">সম্পর্কে</a></li>
+        <li><a href="#contact">যোগাযোগ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>স্বাগতম আমার নতুন ওয়েবসাইটে</h1>
+        <p>
+          এটি একটি পরিচ্ছন্ন, দ্রুতগতির এবং রেসপন্সিভ ওয়েবসাইট টেমপ্লেট। আপনার প্রয়োজন অনুযায়ী লেখা, ছবি বা সেকশন সহজেই পরিবর্তন করতে পারবেন।
+        </p>
+        <a href="#contact" class="btn">যোগাযোগ করুন</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title">আমাদের সেবাসমূহ</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>সেবা ১</h3>
+            <p>এখানে আপনার প্রথম সেবা, প্রজেক্ট বা কাজের সংক্ষিপ্ত বিবরণ লিখুন।</p>
+          </div>
+          <div class="card">
+            <h3>সেবা ২</h3>
+            <p>এখানে আপনার দ্বিতীয় সেবা বা বিশেষত্ব সম্পর্কে তথ্য দিন।</p>
+          </div>
+          <div class="card">
+            <h3>সেবা ৩</h3>
+            <p>এখানে তৃতীয় সেবা বা গ্রাহকদের জন্য আপনার সুবিধাসমূহ তুলে ধরুন।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">আমাদের সম্পর্কে</h2>
+        <div class="card" style="max-width: 760px; margin: 0 auto; text-align: center;">
+          <p>
+            আমরা মানসম্মত কাজ ও সহজ সমাধান পৌঁছে দিতে আগ্রহী। আপনার ওয়েবসাইট, পোর্টফোলিও বা ব্যবসার পরিচয় তুলে ধরতে এই সেকশনটি ব্যবহার করতে পারেন।
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">যোগাযোগ</h2>
+        <div class="contact-box">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">আপনার নাম</label>
+              <input type="text" id="name" name="name" placeholder="নাম লিখুন" required />
+            </div>
+            <div class="form-group">
+              <label for="email">ইমেইল</label>
+              <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">বার্তা</label>
+              <textarea id="message" name="message" rows="4" placeholder="আপনার বার্তা লিখুন..." required></textarea>
+            </div>
+            <button type="submit" class="btn">বার্তা পাঠান</button>
+            <p id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> আমার ওয়েবসাইট। সর্বস্বত্ব সংরক্ষিত।
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const form = document.getElementById("contactForm");
+    const statusText = document.getElementById("formStatus");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      statusText.textContent = `ধন্যবাদ, ${name}! আপনার বার্তাটি গ্রহণ করা হয়েছে (ডেমো ফর্ম)।`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>
